@@ -1,0 +1,34 @@
+{
+ "region": "경기 평택시 장안동",
+ "nameEn": "Hankyong National University Pyeongtaek Campus",
+ "added": "2026-12-11",
+ "rank": 343,
+ "total": 415,
+ "nearby": [
+  {
+   "code": "KOOKJE",
+   "campus": "국제대학교",
+   "km": 1.8
+  },
+  {
+   "code": "PTU",
+   "campus": "평택대학교",
+   "km": 7.1
+  },
+  {
+   "code": "OSAN",
+   "campus": "오산대학교",
+   "km": 11.9
+  },
+  {
+   "code": "YONAM",
+   "campus": "연암대학교",
+   "km": 12.7
+  },
+  {
+   "code": "CAU-DAVINCI",
+   "campus": "중앙대학교 다빈치캠퍼스",
+   "km": 13.1
+  }
+ ]
+}
